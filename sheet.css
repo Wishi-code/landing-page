@@ -1,0 +1,44 @@
+.btn{
+    background-color:orangered;
+    color:white;
+
+}
+.img{
+    width: 200%;
+    height: auto;
+}
+
+h4{
+    text-align: center;
+
+}
+.service-card{
+    border: 1px solid #eee;
+    border-radius: 4px;
+    padding: 2rem 1rem;
+    text-align: center;
+    background-color: #f8f9fa;
+
+}
+.service-title{
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+}
+.services{
+    background-color:antiquewhite
+}
+.p{
+    font-size: 0.5rem;
+    color: lightgray;
+}
+.a{
+    color:orangered;
+    text-decoration: italic;
+    font-size: 0.7rem;
+}
+body{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
